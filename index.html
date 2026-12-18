@@ -16,17 +16,48 @@
     <meta name="theme-color" content="#0f172a" />
 
     <!-- TikTok Pixel -->
-<script>
-!function (w, d, t) {
-  w.TiktokAnalyticsObject=t;var ttq=w[t]=w[t]||[];ttq.methods=["page","track","identify","instances","debug","on","off","once","ready","alias","group","enableCookie","disableCookie","holdConsent","revokeConsent","grantConsent"],ttq.setAndDefer=function(t,e){t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}};for(var i=0;i<ttq.methods.length;i++)ttq.setAndDefer(ttq,ttq.methods[i]);ttq.instance=function(t){for(
-var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n]);return e},ttq.load=function(e,n){var r="https://analytics.tiktok.com/i18n/pixel/events.js",o=n&&n.partner;ttq._i=ttq._i||{},ttq._i[e]=[],ttq._i[e]._u=r,ttq._t=ttq._t||{},ttq._t[e]=+new Date,ttq._o=ttq._o||{},ttq._o[e]=n||{};n=document.createElement("script")
-;n.type="text/javascript",n.async=!0,n.src=r+"?sdkid="+e+"&lib="+t;e=document.getElementsByTagName("script")[0];e.parentNode.insertBefore(n,e)};
+    <script>
+      !function (w, d, t) {
+        w.TiktokAnalyticsObject = t;
+        var ttq = w[t] = w[t] || [];
+        ttq.methods = ["page", "track", "identify", "instances", "debug", "on", "off", "once", "ready", "alias", "group", "enableCookie", "disableCookie", "holdConsent", "revokeConsent", "grantConsent"];
+        ttq.setAndDefer = function (t, e) {
+          t[e] = function () {
+            t.push([e].concat(Array.prototype.slice.call(arguments, 0)));
+          };
+        };
+        for (var i = 0; i < ttq.methods.length; i++) {
+          ttq.setAndDefer(ttq, ttq.methods[i]);
+        }
+        ttq.instance = function (t) {
+          for (var e = ttq._i[t] || [], n = 0; n < ttq.methods.length; n++) {
+            ttq.setAndDefer(e, ttq.methods[n]);
+          }
+          return e;
+        };
+        ttq.load = function (e, n) {
+          var r = "https://analytics.tiktok.com/i18n/pixel/events.js";
+          var o = n && n.partner;
+          ttq._i = ttq._i || {};
+          ttq._i[e] = [];
+          ttq._i[e]._u = r;
+          ttq._t = ttq._t || {};
+          ttq._t[e] = +new Date();
+          ttq._o = ttq._o || {};
+          ttq._o[e] = n || {};
+          n = document.createElement("script");
+          n.type = "text/javascript";
+          n.async = true;
+          n.src = r + "?sdkid=" + e + "&lib=" + t;
+          e = document.getElementsByTagName("script")[0];
+          e.parentNode.insertBefore(n, e);
+        };
 
-
-  ttq.load('DCFPOF3C77U8HJIRTFNG');
-  ttq.page();
-}(window, document, 'ttq');
-</script>
+        // أبقينا معرّف البكسل كما ورد في الكود الأصلي الذي أرسلته.
+        ttq.load("DCFPOF3C77U8HJIRTFNG");
+        ttq.page();
+      }(window, document, "ttq");
+    </script>
     <!-- End TikTok Pixel -->
 
     <style>
@@ -181,7 +212,7 @@ var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n
 
       <a
         class="cta wa"
-        href="https://wa.me/972546855311"
+        href="https://wa.me/972546855311?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%20%D9%85%D9%85%D9%83%D9%86%20%D8%A7%D9%84%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84"
       >
         تواصل معنا عبر واتساب
       </a>
@@ -228,7 +259,10 @@ var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n
 
     <div class="sticky">
       <div class="wrap">
-        <a class="cta wa" href="https://wa.me/972546855311">
+        <a
+          class="cta wa"
+          href="https://wa.me/972546855311?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%20%D9%85%D9%85%D9%83%D9%86%20%D8%A7%D9%84%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84"
+        >
           تواصل معنا عبر واتساب
         </a>
       </div>
@@ -238,37 +272,23 @@ var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n
     <script>
       (function () {
         var phone = "972546855311";
-
-        // رمز اختياري للتعرف على مصدر الطلب
-        // مثال: ?ref=CAMPAIGN01
-        var params = new URLSearchParams(window.location.search);
-        var ref = params.get("ref") || "";
-
-        // قبول الرموز البسيطة فقط
-        if (!/^[a-zA-Z0-9_-]{1,30}$/.test(ref)) {
-          ref = "";
-        }
-
-        var message = ref
-          ? "مرحباً، أرغب بالاستفسار عن العرض، رمز الطلب: " + ref
-          : "مرحباً، أرغب بالاستفسار عن المنتج الذي وصلت إليه من الإعلان.";
-
+        var message = "مرحبا ممكن التفاصيل";
         var whatsappURL =
           "https://wa.me/" + phone + "?text=" + encodeURIComponent(message);
 
         var links = document.querySelectorAll("a.wa");
 
-        // منع تكرار الإحالة عند النقر المزدوج فقط
+        // منع تسجيل أكثر من نقرة أثناء محاولة الانتقال إلى واتساب.
         var clickHandled = false;
         var navigated = false;
 
         function goToWhatsApp() {
           if (navigated) return;
-
           navigated = true;
           window.location.assign(whatsappURL);
         }
 
+        // تحديث الرابطين؛ ويوجد أيضًا رابط احتياطي صحيح في HTML إذا تعطل JavaScript.
         links.forEach(function (link) {
           link.href = whatsappURL;
         });
@@ -284,18 +304,21 @@ var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n
             clickHandled = true;
 
             links.forEach(function (btn) {
-              btn.dataset.originalText = btn.textContent;
+              if (!btn.dataset.originalText) {
+                btn.dataset.originalText = btn.textContent;
+              }
               btn.textContent = "جارٍ فتح واتساب...";
+              btn.setAttribute("aria-disabled", "true");
             });
 
             try {
-              // تسجيل النقرة الفعلية فقط
+              // إرسال حدث واحد لكل محاولة انتقال.
               if (window.ttq && typeof window.ttq.track === "function") {
-                ttq.track("ClickButton");
+                window.ttq.track("ClickButton");
 
-                // محاولة انتظار جاهزية Pixel قبل التحويل
-                if (typeof ttq.ready === "function") {
-                  ttq.ready(function () {
+                // جاهزية Pixel لا تعني تأكيد وصول الحدث إلى خوادم TikTok.
+                if (typeof window.ttq.ready === "function") {
+                  window.ttq.ready(function () {
                     window.setTimeout(goToWhatsApp, 250);
                   });
                 } else {
@@ -308,12 +331,12 @@ var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n
               goToWhatsApp();
             }
 
-            // حماية من تعليق الانتقال إذا لم يستجب Pixel
+            // حد أقصى للانتظار إذا لم يكتمل تحميل Pixel أو لم يعمل ready callback.
             window.setTimeout(goToWhatsApp, 1200);
           });
         });
 
-        // إعادة تفعيل الأزرار عند العودة للصفحة
+        // إعادة تفعيل الأزرار عند عودة المستخدم إلى الصفحة.
         window.addEventListener("pageshow", function () {
           clickHandled = false;
           navigated = false;
@@ -322,6 +345,7 @@ var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n
             if (btn.dataset.originalText) {
               btn.textContent = btn.dataset.originalText;
             }
+            btn.removeAttribute("aria-disabled");
           });
         });
       })();
